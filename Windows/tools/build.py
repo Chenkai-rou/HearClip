@@ -48,6 +48,9 @@ Path('dist').mkdir(exist_ok=True)
 run(os.environ.get('MAKENSIS','makensis'), '-V2' if os.name != 'nt' else '/V2',
     ('-D' if os.name != 'nt' else '/D')+'VERSION='+version, 'tools/HearClip.nsi')
 installer = root / 'dist' / f'HearClip-Windows-x64-{version}-preview.2-Setup.exe'
-Path('QA/payload.sha256').write_text(''.join(digest(p)+'  '+p.relative_to(out).as_posix()+'\n' for p in files))
+# Preserve QA/payload.sha256 as evidence for the published release.
+# The PowerShell checker reads the manifest next to its own script.
+shutil.copyfile('QA/Test-Install.ps1', 'dist/Test-Install.ps1')
+Path('dist/payload.sha256').write_text(''.join(digest(p)+'  '+p.relative_to(out).as_posix()+'\n' for p in files))
 Path('dist/SHA256SUMS.txt').write_text(digest(installer)+'  '+installer.name+'\n')
 print('Built',installer.name,installer.stat().st_size,'bytes;',len(files),'files')
