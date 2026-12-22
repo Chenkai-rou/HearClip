@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全或隐私问题 / Private security report
+    url: https://github.com/Chenkai-rou/HearClip/security/advisories/new
+    about: 涉及个人数据、凭据、非预期麦克风采集或外传时请私下报告。
+  - name: 音源与兼容性测试指南
+    url: https://github.com/Chenkai-rou/HearClip/blob/main/docs/TESTING.md
+    about: 查看如何区分全静音、来源受限和转写问题。

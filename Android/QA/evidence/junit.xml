@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="local.hearclip.android.BehaviorTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-22T14:23:31.919Z" time="0.111">
+  <properties/>
+  <testcase name="cancelAuthorization" classname="local.hearclip.android.BehaviorTest" time="0.008"/>
+  <testcase name="liveDeadlineAndIsolation" classname="local.hearclip.android.BehaviorTest" time="0.028"/>
+  <testcase name="probeCannotWriteOrClear" classname="local.hearclip.android.BehaviorTest" time="0.001"/>
+  <testcase name="failureAndRetry" classname="local.hearclip.android.BehaviorTest" time="0.0"/>
+  <testcase name="timeout" classname="local.hearclip.android.BehaviorTest" time="0.0"/>
+  <testcase name="liveFailureDoesNotThrottle" classname="local.hearclip.android.BehaviorTest" time="0.0"/>
+  <testcase name="finishSameAndEmpty" classname="local.hearclip.android.BehaviorTest" time="0.0"/>
+  <testcase name="probeWav" classname="local.hearclip.android.BehaviorTest" time="0.033"/>
+  <testcase name="invalidTime" classname="local.hearclip.android.BehaviorTest" time="0.0"/>
+  <testcase name="fixtures" classname="local.hearclip.android.BehaviorTest" time="0.037"/>
+  <testcase name="backgroundNeverReplays" classname="local.hearclip.android.BehaviorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

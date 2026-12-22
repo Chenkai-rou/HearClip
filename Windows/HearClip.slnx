@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="src/Core/HearClip.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/Desktop/">
+    <Project Path="src/Desktop/HearClip.csproj" />
+  </Folder>
+  <Folder Name="/src/Speech/">
+    <Project Path="src/Speech/HearClip.Speech.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HearClip.Checks.csproj" />
+  </Folder>
+</Solution>

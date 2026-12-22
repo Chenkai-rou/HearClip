@@ -1,0 +1,7 @@
+build/
+DerivedData/
+xcuserdata/
+*.mobileprovision
+*.p12
+*.xcuserstate
+.DS_Store

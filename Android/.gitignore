@@ -1,0 +1,10 @@
+local.properties
+.gradle/
+.kotlin/
+**/build/
+*.jks
+*.keystore
+**/src/main/assets/models/
+testplayer/src/main/assets/*.wav
+app/libs/*.aar
+!testplayer/src/main/assets/probe.wav

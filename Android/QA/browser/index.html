@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self'; style-src 'unsafe-inline'; form-action 'none'">
+<title>播放与粘贴验证</title>
+<style>
+body {font:16px sans-serif; color:#16363b; margin:16px; background:#f5f9f9}
+h1 {font-size:20px} p {margin:10px 0 4px} audio,video,textarea {width:100%; box-sizing:border-box}
+video {height:144px; background:#123} textarea {border:1px solid #78968f;border-radius:8px;padding:10px;font:16px sans-serif}
+</style>
+<h1>浏览器播放与粘贴验证</h1>
+<p>双音 · 440 Hz → 880 Hz</p>
+<audio controls preload="metadata" src="probe.wav"></audio>
+<p>中文媒体音频</p>
+<audio controls preload="metadata" src="zh-CN.wav"></audio>
+<p>英语视频 · 合成样音</p>
+<video controls playsinline preload="metadata" src="en.mp4"></video>
+<p>多行粘贴验证 · 不提交、不保存</p>
+<textarea rows="7" autocomplete="off" spellcheck="false" aria-label="验证框"></textarea>
+</html>

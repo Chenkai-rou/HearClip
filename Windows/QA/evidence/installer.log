@@ -1,0 +1,23 @@
+
+7-Zip 26.06 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+ 64-bit arm_v:8.5-A locale=C.UTF-8 Threads:10 OPEN_MAX:1048575, ASM
+
+Scanning the drive for archives:
+1 file, 242605946 bytes (232 MiB)
+
+Testing archive: dist/HearClip-Windows-x64-0.1.0-preview.2-Setup.exe
+--
+Path = dist/HearClip-Windows-x64-0.1.0-preview.2-Setup.exe
+Type = Nsis
+Physical Size = 242605946
+Method = LZMA:25
+Solid = +
+Headers Size = 50936
+Embedded Stub Size = 410624
+SubType = NSIS-3 Unicode
+
+Everything is Ok
+
+Files: 501
+Size:       445712531
+Compressed: 242605946

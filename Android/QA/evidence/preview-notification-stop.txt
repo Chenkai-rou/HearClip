@@ -1,0 +1,22 @@
+MEDIA PROJECTION MANAGER (dumpsys media_projection)
+Media Projection:
+null
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  (nothing)
+听题剪贴板
+空闲
+中文（普通话）
+English (US)
+开始监听
+检测声音
+本次转写已结束
+16000 Hz · 370000 帧 · 有声 105600 · -96 dBFS
+识别文字
+28 / 3000
+请把会议安排在星期三上午九点地点是图书馆最后一个词是蓝色
+文字已就绪，点按复制
+复制文字
+清空
+持续更新剪贴板
+默认结束后复制。持续更新仅在前台生效，约每 250 毫秒一次。后台停止后，请回到这里点按复制。
+系统会询问录音与共享权限。只处理允许采集的播放声，不用麦克风，不保存录音，不上传。系统剪贴板历史或同步可能保留文字。

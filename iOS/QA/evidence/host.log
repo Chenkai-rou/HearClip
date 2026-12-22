@@ -1,0 +1,49 @@
+PASS HearClip.xcodeproj references, targets, capabilities and scheme
+PASS ReplayKitProbe/ReplayKitProbe.xcodeproj references, targets, capabilities and scheme
+PASS static check of Apple input paths
+App/PrivacyInfo.xcprivacy: OK
+Config/Info.plist: OK
+ReplayKitProbe/Config/Meter.plist: OK
+PASS 25 transcript cases
+PASS first launch defaults
+PASS one start, no active language change
+PASS one outstanding write, fixed deadline
+PASS C14 disabled timer ignored
+PASS C12 drain accepts late text, no early copy
+PASS C13 exact four writes including final at 720 ms
+PASS C12 stale callbacks cannot affect next session
+PASS C08 blank stop leaves clipboard
+PASS C09 cancelled authorization cannot resume
+PASS C16 interrupted, partial retained, no late copy
+PASS manual copy then clear
+PASS watchdog not triggered early
+PASS C15 eight-second watchdog releases UI with warning
+PASS late finalization ignored
+PASS C18 no false copy success
+PASS C18 retry and clear
+PASS failed live write does not advance deadline
+PASS manual copy cancels pending write
+PASS final copy even without change
+PASS background stop defers copy
+PASS return to foreground never replays
+PASS foreground one-tap copy
+PASS probe never transcribes or overwrites
+PASS resource failure isolated
+PASS forced exit skips final copy
+PASS only language persists
+PASS non-finite ranges ignored
+PASS explicit denial only
+PASS 28 session and state checks
+CMSampleBuffer stereo 44100 -> 16000 Hz · 32000 帧 · 有声 32000 · -7 dBFS 440 → 880 Hz ✓
+CMSampleBuffer stereo 48000 -> 16000 Hz · 32000 帧 · 有声 32000 · -7 dBFS 440 → 880 Hz ✓
+CMSampleBuffer stereo 96000 -> 16000 Hz · 32000 帧 · 有声 32000 · -8 dBFS 440 → 880 Hz ✓
+PASS isolated tone probe 16000 Hz · 64000 帧 · 有声 32000 · -96 dBFS 440 → 880 Hz ✓
+PASS zero gate, frame gaps, bounded pre-roll
+音频处理积压，已停止。请关闭高负载应用后重试。
+PASS back pressure, no silent drop
+正在检查中文本地资源…
+Apple Speech zh-CN <AVAudioFormat address:  1 ch,  16000 Hz, Int16> results 30 intact true
+Synthetic QA output 请把会议安排在星期三上午 9点地点是图书馆最后一个词是蓝色。
+PASS synthetic final word 蓝色
+SKIP asset not installed en-US
+SKIP iOS build: iPhoneOS SDK unavailable. QA above used the macOS SDK.

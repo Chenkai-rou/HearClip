@@ -1,0 +1,11 @@
+<resources>
+    <string name="counter">%1$d / 3000</string>
+    <color name="jade">#00766C</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/jade</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F4F7F8</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

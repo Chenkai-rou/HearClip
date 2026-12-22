@@ -1,0 +1,19 @@
+听题剪贴板 · 离线模型与运行库
+
+模型权重与词表按上游 Apache License 2.0 原样随包提供，英文文件名已缩短。
+中文  csukuangfj/sherpa-onnx-streaming-zipformer-zh-int8-2025-06-30
+https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-zh-int8-2025-06-30/tree/a65c41b60ff6b0a4da38b0e64eabf038861c2318
+英语  csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26
+https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26/tree/672fbf1b30579d6585301139bb363f42a0ad4a24
+选用各自的 INT8 编码器和连接器、浮点解码器及 tokens.txt，英语使用 left-128。
+逐文件来源与校验值见 assets.lock.json。
+
+sherpa-onnx 2.0.4 · The Next-gen Kaldi development team
+Copyright 2019–2023 Xiaomi Corporation and contributors
+https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.4
+Apache License 2.0 · 见 Apache-2.0.txt
+ONNX Runtime 1.28.2 · Microsoft · MIT
+https://github.com/microsoft/onnxruntime/tree/v1.28.2
+见 onnxruntime-MIT.txt 和 onnxruntime-notices.txt。
+NAudio.Core / NAudio.Wasapi 2.2.1 · Mark Heath · MIT · 见 NAudio-MIT.txt
+.NET / Windows Desktop Runtime 10.0.16 · .NET Foundation · 见 dotnet.txt、dotnet-notices.txt 与 windowsdesktop.txt

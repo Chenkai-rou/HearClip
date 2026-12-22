@@ -1,0 +1,54 @@
+name: ReplayKitProbe
+options:
+  createIntermediateGroups: true
+  developmentLanguage: zh-Hans
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1,2"
+    SUPPORTS_MACCATALYST: NO
+    PROBE_BUNDLE_ID: local.hearclip.replayprobe
+targets:
+  ReplayKitProbe:
+    type: application
+    platform: iOS
+    sources:
+      - path: Host
+      - path: ../App/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(PROBE_BUNDLE_ID)
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: 听题音源检测
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - target: MeterExtension
+        embed: true
+      - sdk: ReplayKit.framework
+    scheme:
+      gatherCoverageData: false
+  MeterExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Extension
+      - path: ../App/PCM.swift
+      - path: ../App/SignalMeter.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(PROBE_BUNDLE_ID).meter
+        INFOPLIST_FILE: Config/Meter.plist
+        GENERATE_INFOPLIST_FILE: NO
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+    dependencies:
+      - sdk: ReplayKit.framework
+      - sdk: CoreMedia.framework
+      - sdk: AVFoundation.framework

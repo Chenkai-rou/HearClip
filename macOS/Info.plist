@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>听题剪贴板</string>
+<key>CFBundleDisplayName</key><string>听题剪贴板</string>
+<key>CFBundleIdentifier</key><string>local.hearclip.app</string>
+<key>CFBundleExecutable</key><string>HearClip</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.1.1</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSSpeechRecognitionUsageDescription</key><string>将系统声音识别为中文或英文文字，结束监听后复制到剪贴板。</string>
+<key>NSAudioCaptureUsageDescription</key><string>采集腾讯会议等应用播放的系统声音，用于本机中文或英文转写。不采集麦克风，不保存录音。</string>
+</dict></plist>

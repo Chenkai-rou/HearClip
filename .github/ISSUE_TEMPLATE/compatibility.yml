@@ -1,0 +1,41 @@
+name: 音源兼容性 / Playback compatibility
+description: 按设备、应用和路由记录有声或无声的结果
+title: "[Compatibility] "
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: 请将普通媒体与会议远端人声分开报告。不要附上私人录音、会议内容、链接或参与者信息。
+  - type: input
+    id: environment
+    attributes:
+      label: 设备、系统和 HearClip 版本
+    validations:
+      required: true
+  - type: input
+    id: player
+    attributes:
+      label: 播放应用及版本
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: 声源
+      options: [本地媒体, 浏览器, 网课, 会议远端人声, 其他]
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: 音频输出
+      options: [扬声器, 有线耳机, 蓝牙, 其他]
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: 双音对照、目标声音和粘贴结果
+      description: 请注明是否真机、是否排除其他声源、前后台切换、有声帧、是否包含末词。只看到会议提示音时请明确说明。
+    validations:
+      required: true

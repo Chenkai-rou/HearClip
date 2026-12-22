@@ -1,0 +1,41 @@
+PASS PCM / Goertzel · synthetic file only · Signal { Frames = 64000, Audible = 32000, Db = -96, Low = True, High = True, Gaps = 0, Verified = True, ToneText = 440 → 880 Hz ✓ }
+PASS 25 transcript fixtures
+PASS 23 lifecycle / timing / clipboard / shortcut checks
+FILE zh-CN 16000Hz x1, first 1370 ms, process 1624 ms, flush 36 ms, chars 28
+请把会议安排在星期三上午九点地点是图书馆最后一个词是蓝色
+   in_sample_rate: 44100
+   output_sample_rate: 16000
+
+FILE zh-CN 44100Hz x1, first 1156 ms, process 1403 ms, flush 38 ms, chars 28
+请把会议安排在星期三上午九点地点是图书馆最后一个词是蓝色
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+FILE zh-CN 48000Hz x1, first 1141 ms, process 1389 ms, flush 37 ms, chars 28
+请把会议安排在星期三上午九点地点是图书馆最后一个词是蓝色
+FILE en-US 16000Hz x1, first 727 ms, process 861 ms, flush 15 ms, chars 110
+PLEASE MOVE THE MEETING TO WEDNESDAY AT NINE IN THE MORNING WE WILL MEET AT THE LIBRARY THE FINAL WORD IS BLUE
+   in_sample_rate: 44100
+   output_sample_rate: 16000
+
+FILE en-US 44100Hz x1, first 697 ms, process 823 ms, flush 16 ms, chars 110
+PLEASE MOVE THE MEETING TO WEDNESDAY AT NINE IN THE MORNING WE WILL MEET AT THE LIBRARY THE FINAL WORD IS BLUE
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+FILE en-US 48000Hz x1, first 701 ms, process 832 ms, flush 16 ms, chars 110
+PLEASE MOVE THE MEETING TO WEDNESDAY AT NINE IN THE MORNING WE WILL MEET AT THE LIBRARY THE FINAL WORD IS BLUE
+PASS capture worker · 48k dual tone; no decoder and no clipboard
+PASS capture worker · audible input reports absent model
+PASS capture worker · silent source leaves model unloaded and clipboard intact
+PASS capture worker · startup error before mix format
+PASS capture worker · endpoint lost during drain
+PASS capture worker · cancelled startup cannot activate late device
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+PASS capture worker · zh-CN 48000Hz final second arrives after stop, final copy includes 蓝色
+   in_sample_rate: 44100
+   output_sample_rate: 16000
+
+PASS capture worker · en-US 44100Hz final second arrives after stop, final copy includes BLUE

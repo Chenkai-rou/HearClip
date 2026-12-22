@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.csv text eol=crlf
+*.png binary
+*.ico binary
+*.wav binary
+*.jar binary
+*.xcassets/**/Contents.json text eol=lf
+**/QA/evidence/** linguist-generated=true
+**/packages.lock.json linguist-generated=true
+**/licenses/** linguist-vendored=true
+Windows/Licenses/** linguist-vendored=true -text -whitespace
+Android/gradle/wrapper/** linguist-vendored=true
+Android/gradlew* linguist-vendored=true
