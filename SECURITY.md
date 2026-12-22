@@ -7,3 +7,21 @@
 下载文件请核对对应 Release 中的 SHA256SUMS.txt。散列值用于检测文件变化，无法取代平台签名。Windows 预览版未签名，Android APK 使用测试证书，macOS 包为临时签名且未公证。iOS 只提供 Xcode 工程。
 
 For private reports, use [GitHub Security Advisories](https://github.com/Chenkai-rou/HearClip/security/advisories/new). Include the affected build, impact and a minimal synthetic reproduction. Please omit recordings, credentials and clipboard data.
+
+## Verify a download
+
+下载后核对 [SHA-256 清单](docs/SHA256SUMS.txt) 中同名文件的值。仅适用于每个版本下单独上传的 EXE、APK 或 ZIP。GitHub 自动生成的源码压缩包不在清单里。若校验失败，请不要运行，先确认版本、文件名和下载是否完整。
+
+From a trusted clone of the repository, use Python 3 to verify the file without opening or executing it. Keep its original filename. Use the actual download path and repeat `--artifact` for additional files.
+
+```sh
+python3 scripts/check.py --artifact ~/Downloads/HearClip-macOS-arm64-1.1.1.zip
+```
+
+无需克隆也可以在下载目录使用系统工具，将输出与对应版本下的 SHA256SUMS.txt 对照。A matching checksum confirms file integrity against that list. It does not establish platform signing or notarization.
+
+| 平台 | 计算 SHA-256 的示例 |
+| --- | --- |
+| Windows PowerShell | `Get-FileHash .\HearClip-Windows-x64-0.1.0-preview.2-Setup.exe -Algorithm SHA256` |
+| macOS | `shasum -a 256 HearClip-macOS-arm64-1.1.1.zip` |
+| Linux | `sha256sum HearClip-Android-0.1.0-preview.apk` |

@@ -1,6 +1,6 @@
 # 参与 HearClip
 
-感谢你愿意帮助改进系统播放声转写。可以先用[问题模板](https://github.com/Chenkai-rou/HearClip/issues/new/choose)报告故障或兼容性，也可以直接提交范围明确的 PR。
+欢迎参加开发，请先阅读[社区行为准则](CODE_OF_CONDUCT.md)。可以先用[问题模板](https://github.com/Chenkai-rou/HearClip/issues/new/choose)报告故障或兼容性，也可以直接提交范围明确的 PR。
 
 ## 本地开发
 
@@ -17,5 +17,3 @@
 - 设备报告只使用合成样本或经授权的测试材料。遇到安全或隐私问题请走[私下反馈](SECURITY.md)。
 
 提交项目原创代码即同意以仓库的 [MIT 许可](LICENSE) 贡献。引入第三方代码或模型时，请注明来源、固定版本、校验值和许可。
-
-请尊重其他贡献者，围绕可复现的问题讨论。提出异议时给出测试条件或可验证的证据，避免分享他人隐私。

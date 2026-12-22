@@ -25,7 +25,7 @@
 | [Android](Android) | [0.1.0 · 测试 APK](https://github.com/Chenkai-rou/HearClip/releases/tag/android-v0.1.0-preview.1) | Android 10+，arm64 / x86_64。Android 15 模拟器已通过跨应用播放和离线中英文转写 |
 | [iOS / iPadOS](iOS) | [0.1.0 · Xcode 工程](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.1) | 主应用面向 iOS 27+。需自行签名，尚未用 iOS SDK 构建或真机验证 |
 
-各平台独立发布。下载时请在对应版本的 **Assets** 中选应用文件。Windows 和 Android 安装包包含两套本地模型。Apple 平台使用系统语音资源，首次可能需要联网下载。
+各平台独立发布。下载时请在对应版本的 **Assets** 中选应用文件，下载后可对照 [SHA-256 校验值](docs/SHA256SUMS.txt) 确认文件完整。Windows 和 Android 安装包包含两套本地模型。Apple 平台使用系统语音资源，首次可能需要联网下载。
 
 > [!IMPORTANT]
 > 不同应用允许采集的音频范围不同。请先用目标来源测试。浏览器或播放器有声，不能证明会议远端人声可用。Windows、Android、iOS 的腾讯会议远端语音均待实测。遇到静音，应用不会改用麦克风。

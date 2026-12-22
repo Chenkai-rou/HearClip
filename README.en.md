@@ -11,6 +11,8 @@ HearClip transcribes permitted **system playback** locally in Mandarin or US Eng
 | [Android](Android) | [Test APK](https://github.com/Chenkai-rou/HearClip/releases/tag/android-v0.1.0-preview.1) | Android 10+, ARM64 or x86-64. Offline cross-app transcription tested on an Android 15 emulator. Test signing key. |
 | [iOS / iPadOS](iOS) | [Xcode projects](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.1) | Main target requires iOS 27+. Source only. The iOS build and device behavior are unverified. |
 
+[SHA-256 checksums](docs/SHA256SUMS.txt) are available for the four named downloads under **Assets**. See the [verification guide](SECURITY.md#verify-a-download) for commands.
+
 ## How it works
 
 - Select one language per session. Starting clears the previous transcript. The latest 3,000 characters are retained, and empty results leave the clipboard unchanged.
@@ -25,4 +27,4 @@ A player test cannot establish meeting compatibility. Verify each target separat
 
 Run `python3 scripts/check.py` from a fresh clone to validate the repository without hardware or model downloads. For Windows and Android, run `python3 tools/assets.py` inside the platform directory before building. The script checks SHA-256 against pinned upstream files. Each platform has its own version, test instructions and release tag.
 
-[Validation](docs/TESTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Validation](docs/TESTING.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [MIT license](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
