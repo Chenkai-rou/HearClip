@@ -1,0 +1,36 @@
+name: Build unsigned iOS IPA
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  device:
+    runs-on: xcode-27
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compile arm64 device release and package IPA
+        run: bash iOS/tools/ipa.sh
+      - name: Save IPA and checksum
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: HearClip-iOS-device
+          path: |
+            iOS/dist/*.ipa
+            iOS/dist/*.ipa.sha256
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+      - name: Launch a separate build on an iPad simulator
+        run: bash iOS/tools/check-ipad.sh
+      - name: Save simulator launch screen
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: HearClip-iPad-launch
+          path: iOS/dist/iPad-launch.png
+          if-no-files-found: error
+          retention-days: 7
