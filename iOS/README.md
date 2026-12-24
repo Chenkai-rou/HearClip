@@ -1,10 +1,14 @@
 # 听题剪贴板 · iOS 0.1.0（2）
 
-[下载未签名 IPA](https://github.com/Chenkai-rou/HearClip/releases/download/ios-v0.1.0-preview.2/HearClip-iOS-0.1.0-preview.2-unsigned.ipa) · [发布说明与校验值](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.2)
+[下载未签名 IPA](https://github.com/Chenkai-rou/HearClip/releases/download/ios-v0.1.0-preview.2/HearClip.ipa) · [发布说明与校验值](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.2)
 
 适用于 iOS / iPadOS 27.0 及以上的 arm64 设备。安装前要自行签名。尚未验证真机安装、跨应用播放声和后台行为。
 
 主工程为 [HearClip.xcodeproj](HearClip.xcodeproj)。它使用 SwiftUI、ScreenCaptureKit 和 Apple 本机 SpeechTranscriber。当前为开发验证版，最低 iOS / iPadOS 27。旧系统的 [ReplayKitProbe](ReplayKitProbe/ReplayKitProbe.xcodeproj) 仅用于音源检测。两个工程互相独立，主应用不嵌入广播扩展。
+
+## 传到手机或 iPad
+
+如需导入签名工具，请在“文件”中选择 HearClip.ipa。如果隔空投送触发了安装提示或只出现主屏幕图标，请改传 [HearClip-Transfer.zip](https://github.com/Chenkai-rou/HearClip/releases/download/ios-v0.1.0-preview.2/HearClip-Transfer.zip)，在“文件”中轻点 ZIP 一次即可取出唯一的 HearClip.ipa。保留 IPA 扩展名，无需继续解压。[校验值](https://github.com/Chenkai-rou/HearClip/releases/download/ios-v0.1.0-preview.2/HearClip-SHA256.txt) 同时列出这两个文件。
 
 ## 用 Xcode 在真机安装
 

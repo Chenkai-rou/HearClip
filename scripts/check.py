@@ -40,7 +40,7 @@ def rows(path):
 def check_downloads(artifacts):
     checksums = {}
     for line in (ROOT / "docs/SHA256SUMS.txt").read_text(encoding="ascii").splitlines():
-        match = re.fullmatch(r"([0-9a-f]{64})  (HearClip-[a-zA-Z0-9._-]+)", line)
+        match = re.fullmatch(r"([0-9a-f]{64})  (HearClip(?:\.ipa|-[a-zA-Z0-9._-]+))", line)
         require(match, "Malformed download checksum")
         digest, filename = match.groups()
         require(filename not in checksums, f"Duplicate checksum for {filename}")
