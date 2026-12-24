@@ -1,4 +1,5 @@
 68e8ba206331f33bcfa16ea516c3b2eb72753eeb6e73365d3b2f2d7a5bbe9291  HearClip-Android-0.1.0-preview.apk
-53053da358763ae994975d6b33135210cb599a6c538095ee529ca735a86c9b3a  HearClip-iOS-0.1.0-Xcode.zip
-15aceb052c0a7ce0604fbefcc07980ebf4fe149a3aeef8a08b3a2f4e1f9b7453  HearClip-macOS-arm64-1.1.1.zip
 40c6f290174ffab51a70a31dc3053d899407bc41886e0ab024b15938614e1ce4  HearClip-Windows-x64-0.1.0-preview.2-Setup.exe
+53053da358763ae994975d6b33135210cb599a6c538095ee529ca735a86c9b3a  HearClip-iOS-0.1.0-Xcode.zip
+41b597e326e741f5def3394cfdd6c6e89c243bf818a099c5ac0fa2733fd52848  HearClip-iOS-0.1.0-preview.2-unsigned.ipa
+15aceb052c0a7ce0604fbefcc07980ebf4fe149a3aeef8a08b3a2f4e1f9b7453  HearClip-macOS-arm64-1.1.1.zip

@@ -4,13 +4,13 @@
 
 请说明平台、系统和应用版本、安装来源、最小复现步骤、影响及可能的缓解方式。可用双音或合成语音代替真实内容。请勿附上会议录音、授权令牌、真实剪贴板、设备序列号或完整系统日志。
 
-下载文件请核对对应 Release 中的 SHA256SUMS.txt。散列值用于检测文件变化，无法取代平台签名。Windows 预览版未签名，Android APK 使用测试证书，macOS 包为临时签名且未公证。iOS 只提供 Xcode 工程。
+下载文件请核对对应 Release 中的 SHA256SUMS.txt。散列值用于检测文件变化，无法取代平台签名。Windows 预览版未签名，Android APK 使用测试证书，macOS 包为临时签名且未公证。iOS 提供未签名的真机 IPA 和 Xcode 工程。
 
 For private reports, use [GitHub Security Advisories](https://github.com/Chenkai-rou/HearClip/security/advisories/new). Include the affected build, impact and a minimal synthetic reproduction. Please omit recordings, credentials and clipboard data.
 
 ## Verify a download
 
-下载后核对 [SHA-256 清单](docs/SHA256SUMS.txt) 中同名文件的值。仅适用于每个版本下单独上传的 EXE、APK 或 ZIP。GitHub 自动生成的源码压缩包不在清单里。若校验失败，请不要运行，先确认版本、文件名和下载是否完整。
+下载后核对 [SHA-256 清单](docs/SHA256SUMS.txt) 中同名文件的值。仅适用于每个版本下单独上传的 EXE、APK、IPA 或 ZIP。GitHub 自动生成的源码压缩包不在清单里。若校验失败，请不要运行，先确认版本、文件名和下载是否完整。
 
 From a trusted clone of the repository, use Python 3 to verify the file without opening or executing it. Keep its original filename. Use the actual download path and repeat `--artifact` for additional files.
 

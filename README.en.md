@@ -9,9 +9,9 @@ HearClip transcribes permitted **system playback** locally in Mandarin or US Eng
 | [macOS](macOS) | [1.1.1 build 3](https://github.com/Chenkai-rou/HearClip/releases/tag/macos-v1.1.1) | Apple Silicon, macOS 26+. Ad hoc signature, no notarization. |
 | [Windows](Windows) | [x64 preview](https://github.com/Chenkai-rou/HearClip/releases/tag/windows-v0.1.0-preview.2) | Unsigned. Cross-built and unpacked for verification. Native testing pending. |
 | [Android](Android) | [Test APK](https://github.com/Chenkai-rou/HearClip/releases/tag/android-v0.1.0-preview.1) | Android 10+, ARM64 or x86-64. Offline cross-app transcription tested on an Android 15 emulator. Test signing key. |
-| [iOS / iPadOS](iOS) | [Xcode projects](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.1) | Main target requires iOS 27+. Source only. The iOS build and device behavior are unverified. |
+| [iOS / iPadOS](iOS) | [Unsigned IPA](https://github.com/Chenkai-rou/HearClip/releases/download/ios-v0.1.0-preview.2/HearClip-iOS-0.1.0-preview.2-unsigned.ipa) · [Notes](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.2) | arm64 device build for iOS / iPadOS 27+. Installation and on-device behavior are unverified. |
 
-[SHA-256 checksums](docs/SHA256SUMS.txt) are available for the four named downloads under **Assets**. See the [verification guide](SECURITY.md#verify-a-download) for commands.
+[SHA-256 checksums](docs/SHA256SUMS.txt) are available for the named downloads under **Assets**. See the [verification guide](SECURITY.md#verify-a-download) for commands.
 
 ## How it works
 

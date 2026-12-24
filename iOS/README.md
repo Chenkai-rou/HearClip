@@ -1,8 +1,12 @@
-# 听题剪贴板 · iOS 0.1.0（1）
+# 听题剪贴板 · iOS 0.1.0（2）
+
+[下载未签名 IPA](https://github.com/Chenkai-rou/HearClip/releases/download/ios-v0.1.0-preview.2/HearClip-iOS-0.1.0-preview.2-unsigned.ipa) · [发布说明与校验值](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.2)
+
+适用于 iOS / iPadOS 27.0 及以上的 arm64 设备。安装前要自行签名。尚未验证真机安装、跨应用播放声和后台行为。
 
 主工程为 [HearClip.xcodeproj](HearClip.xcodeproj)。它使用 SwiftUI、ScreenCaptureKit 和 Apple 本机 SpeechTranscriber。当前为开发验证版，最低 iOS / iPadOS 27。旧系统的 [ReplayKitProbe](ReplayKitProbe/ReplayKitProbe.xcodeproj) 仅用于音源检测。两个工程互相独立，主应用不嵌入广播扩展。
 
-## 在真机安装
+## 用 Xcode 在真机安装
 
 1. 在 Mac 上安装支持 iOS 27 SDK 的完整 Xcode 27 或更新版。主工程已生成，打开时无需 XcodeGen、CocoaPods 或其他依赖。先完整解压源码，保留同级目录。
 2. 在 Xcode 的 Settings → Accounts 中添加自己的 Apple 账户。打开主工程，选择目标 HearClip，在 Signing & Capabilities 保持自动签名并选择自己的 Team。若默认标识 `local.hearclip.ios` 不可用，改为可注册的唯一标识。工程不含证书、Team ID 或私钥。
@@ -20,6 +24,10 @@
 [应用内录制](https://developer.apple.com/documentation/replaykit/rpscreenrecorder)的范围不能证明能听到其他应用。iOS 16–26 可单独打开 ReplayKitProbe 工程。设置项目层的 `PROBE_BUNDLE_ID` 为独有标识，为两个目标选同一 Team，保留扩展的 `.meter` 后缀。运行主目标 ReplayKitProbe。在 Mac “控制台”选中手机并筛选子系统 `local.hearclip.probe`。按系统广播按钮，保持麦克风关闭，选择听题播放声音检测，切到播放器播放双音并从系统停止。
 
 [广播处理扩展](https://developer.apple.com/documentation/replaykit/rpbroadcastsamplehandler)仅处理 `.audioApp`。系统送来的其他类型立即忽略。系统日志只记录开始、暂停、结束、格式、电平和计数。没有写文件、上传、转写、剪贴板或跨进程保存文字的代码。需在真机检查前后台、系统暂停、耗时和内存，旧系统未列为主应用支持范围。
+
+## 构建未签名 IPA
+
+在完整 Xcode 27 的环境中，从 iOS 目录运行 `bash tools/ipa.sh`。脚本使用 Release 配置构建设备目标，核对平台与架构后输出到 dist。也可以手动运行仓库的 Build unsigned iOS IPA。另一个脚本 `bash tools/check-ipad.sh` 只验证应用能否在 iPad 模拟器启动。两者产物分开，模拟器不能代替设备上的音源测试。
 
 ## 开发检查
 

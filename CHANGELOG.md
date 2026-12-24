@@ -2,6 +2,10 @@
 
 每个平台独立编号和打标签。应用版本以对应工程为准。测试版在 GitHub Releases 标为 Pre-release。
 
+## iOS 0.1.0（2） · 2026-12-24
+
+[未签名 IPA](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.2) 面向 iPhone 和 iPad，要求系统 27.0 或更高版本。见 [iOS 发布说明](iOS/CHANGELOG.md)。
+
 ## 首次公开版本 · 2026-12-22
 
 | 标签 | 内容 |

@@ -23,7 +23,7 @@
 | [macOS](macOS) | [1.1.1 · 构建 3](https://github.com/Chenkai-rou/HearClip/releases/tag/macos-v1.1.1) | Apple Silicon，macOS 26+。原版，临时签名，未公证 |
 | [Windows](Windows) | [0.1.0 · x64 预览安装包](https://github.com/Chenkai-rou/HearClip/releases/tag/windows-v0.1.0-preview.2) | 未签名。已交叉编译、核对安装文件，待 Windows 实机验证 |
 | [Android](Android) | [0.1.0 · 测试 APK](https://github.com/Chenkai-rou/HearClip/releases/tag/android-v0.1.0-preview.1) | Android 10+，arm64 / x86_64。Android 15 模拟器已通过跨应用播放和离线中英文转写 |
-| [iOS / iPadOS](iOS) | [0.1.0 · Xcode 工程](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.1) | 主应用面向 iOS 27+。需自行签名，尚未用 iOS SDK 构建或真机验证 |
+| [iOS / iPadOS](iOS) | [0.1.0 · 未签名 IPA](https://github.com/Chenkai-rou/HearClip/releases/download/ios-v0.1.0-preview.2/HearClip-iOS-0.1.0-preview.2-unsigned.ipa) · [说明](https://github.com/Chenkai-rou/HearClip/releases/tag/ios-v0.1.0-preview.2) | iOS / iPadOS 27+，arm64 真机包，尚未真机试装 |
 
 各平台独立发布。下载时请在对应版本的 **Assets** 中选应用文件，下载后可对照 [SHA-256 校验值](docs/SHA256SUMS.txt) 确认文件完整。Windows 和 Android 安装包包含两套本地模型。Apple 平台使用系统语音资源，首次可能需要联网下载。
 
